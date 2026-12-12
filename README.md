@@ -1,7 +1,7 @@
 # Invisibility Cloak 🪄
 
 [![CI](https://github.com/mehmetfatihonkol/invisibility-cloak/actions/workflows/ci.yml/badge.svg)](https://github.com/mehmetfatihonkol/invisibility-cloak/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-green)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
@@ -124,7 +124,7 @@ pytest
 ruff check .
 ```
 
-The tests build synthetic scenes (a textured room, a blue cloak with a glare stripe, a navy jacket, a finger) and check every step, so they run without a camera. CI runs them on Python 3.9, 3.11 and 3.12.
+The tests build synthetic scenes (a textured room, a blue cloak with a glare stripe, a navy jacket, a finger) and check every step, so they run without a camera. CI runs them on Python 3.10, 3.12 and 3.13.
 
 ---
 

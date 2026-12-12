@@ -83,7 +83,7 @@ def open_sliders(ranges: List[HSVRange]) -> None:
     cv2.namedWindow("HSV")
     cv2.resizeWindow("HSV", 400, 280)
     values = [lo[0], hi[0], lo[1], hi[1], lo[2], hi[2]]
-    for name, val, top in zip(SLIDERS, values, [179, 179, 255, 255, 255, 255]):
+    for name, val, top in zip(SLIDERS, values, [179, 179, 255, 255, 255, 255], strict=True):
         cv2.createTrackbar(name, "HSV", int(val), top, lambda _: None)
 
 

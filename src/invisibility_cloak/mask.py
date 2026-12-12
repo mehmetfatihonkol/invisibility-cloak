@@ -56,7 +56,7 @@ def _bridge_borders(mask: np.ndarray, max_gap: float = 0.3) -> np.ndarray:
         on = np.flatnonzero(line)
         if len(on) < 2:
             continue
-        for a, b in zip(on[:-1], on[1:]):
+        for a, b in zip(on[:-1], on[1:], strict=True):
             if 1 < b - a <= max_gap * len(line):
                 line[a:b] = 255
     return out

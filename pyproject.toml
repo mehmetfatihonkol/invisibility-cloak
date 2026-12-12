@@ -9,7 +9,7 @@ description = "Harry Potter's invisibility cloak in real time with Python, OpenC
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [{ name = "Mehmet Fatih Önkol" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["opencv-python>=4.8", "numpy>=1.24"]
 keywords = ["opencv", "computer-vision", "image-processing", "hsv", "invisibility-cloak"]
 classifiers = [
@@ -37,9 +37,9 @@ pythonpath = ["src"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py39"
+target-version = "py310"
 extend-exclude = ["examples"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
-ignore = ["UP006", "UP007", "UP035", "UP045"]  # keep typing.List / Optional for Python 3.9
+ignore = ["UP006", "UP007", "UP035", "UP045"]  # keep typing.List / Optional style

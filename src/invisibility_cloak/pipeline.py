@@ -91,7 +91,9 @@ def hsv_panels(frame: np.ndarray, scale: float = 1 / 3) -> np.ndarray:
     size = (int(frame.shape[1] * scale), int(frame.shape[0] * scale))
     panels: List[np.ndarray] = []
     for img, name in zip(
-        [hue, cv2.cvtColor(s, cv2.COLOR_GRAY2BGR), cv2.cvtColor(v, cv2.COLOR_GRAY2BGR)], "HSV"
+        [hue, cv2.cvtColor(s, cv2.COLOR_GRAY2BGR), cv2.cvtColor(v, cv2.COLOR_GRAY2BGR)],
+        "HSV",
+        strict=True,
     ):
         img = cv2.resize(img, size)
         draw_label(img, name)
