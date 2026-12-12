@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invisibility-cloak"
+version = "1.0.0"
+description = "Harry Potter's invisibility cloak in real time with Python, OpenCV and NumPy."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Mehmet Fatih Önkol" }]
+requires-python = ">=3.9"
+dependencies = ["opencv-python>=4.8", "numpy>=1.24"]
+keywords = ["opencv", "computer-vision", "image-processing", "hsv", "invisibility-cloak"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+invisibility-cloak = "invisibility_cloak.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mehmetfatihonkol/invisibility-cloak"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+extend-exclude = ["examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["UP006", "UP007", "UP035", "UP045"]  # keep typing.List / Optional for Python 3.9
