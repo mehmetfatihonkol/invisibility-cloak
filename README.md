@@ -9,7 +9,7 @@ Harry Potter's invisibility cloak with Python, OpenCV and NumPy. Hold up a singl
 
 <p align="center"><img src="assets/demo.gif" width="480" alt="Left: original. Right: the blue paper disappears."></p>
 
-> 🇹🇷 Türkçe açıklama aşağıda. Bu repo, [@thefatihonkol](https://www.instagram.com/thefatihonkol/) Instagram videosundaki "Görüntü İşleme 101" bölümünün kodu.
+> This repo contains the code from the "Image Processing 101" section of [@thefatihonkol](https://www.instagram.com/thefatihonkol/)'s Instagram video.
 
 ## Quick start
 
@@ -126,19 +126,6 @@ ruff check .
 
 The tests build synthetic scenes (a textured room, a blue cloak with a glare stripe, a navy jacket, a finger) and check every step, so they run without a camera. CI runs them on Python 3.10, 3.12 and 3.13.
 
----
-
-## 🇹🇷 Türkçe
-
-Python, OpenCV ve NumPy ile görünmezlik pelerini. Tek renkli bir kâğıt ya da kumaş tut, webcam'de canlı ya da kaydettiğin bir videoda kaybolsun.
-
-**Kurulum ve çalıştırma:** `pip install -e .` → `invisibility-cloak live`. Program 3 saniye sayar: kadrajdan çık, boş oda çekilsin, sonra geri gelip pelerini tut. Videodaki kısa sürüm için: `pip install -r requirements.txt` → `python examples/cloak_reel.py`.
-
-**Nasıl çalışıyor?** Boş odanın kareleri NumPy medyanıyla temiz bir arka plana dönüşür → görüntü HSV'ye çevrilir → `cv2.inRange` pelerinin rengini seçer → beyaz alanlara arka planın pikselleri konur.
-
-**Gerçek çekimde neler eklendi?** Parlama ve kırışıklar için iki kademeli (hysteresis) maske ve delik doldurma, koyu kıyafetler için katı renk eşiği, parmaklar ve yüz için ten koruması, kayan kamera için SIFT ile arka plan hizalama ve otomatik pozlama için renk eşleme.
-
-**Renk seçimi:** Ne kıyafetine ne de odana benzeyen canlı, mat, tek renkli bir şey seç. Mavi ve yeşil en iyisi. Kırmızı ten rengine yakın olduğu için yüzün de kaybolabilir.
 
 ## License
 
